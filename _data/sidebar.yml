@@ -1,0 +1,30 @@
+# SPDX-FileCopyrightText: 2026 Saalim Quadri <danascape@gmail.com>
+# SPDX-License-Identifier: Apache-2.0
+
+veya:
+  title: Veya
+  groups:
+    - title: Start
+      links:
+        - { title: "How Veya reaches your app", href: "/documentation/veya/" }
+        - { title: "Add Veya in 10 minutes", href: "/documentation/veya-sdk/quickstart/" }
+    - title: Without code
+      links:
+        - { title: "App Actions and shortcuts", href: "/documentation/veya/app-actions/" }
+    - title: Veya SDK
+      links:
+        - { title: "Sharing context", href: "/documentation/veya-sdk/context/" }
+        - { title: "Vocabulary", href: "/documentation/veya-sdk/vocabulary/" }
+        - { title: "Actions", href: "/documentation/veya-sdk/actions/" }
+        - { title: "Signals", href: "/documentation/veya-sdk/signals/" }
+    - title: Pvot OS
+      links:
+        - { title: "App Functions", href: "/documentation/veya/app-functions/" }
+    - title: Reference
+      links:
+        - { title: "Binder protocol", href: "/documentation/veya-sdk/protocol/" }
+        - { title: "Stability promise", href: "/documentation/veya-sdk/stability/" }
+        - { title: "Model contract", href: "/documentation/veya-model/contract/" }
+    - title: Design
+      links:
+        - { title: "Designing for Veya", href: "/design/veya/" }
