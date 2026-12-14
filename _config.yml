@@ -1,0 +1,44 @@
+# SPDX-FileCopyrightText: 2026 Saalim Quadri <danascape@gmail.com>
+# SPDX-License-Identifier: Apache-2.0
+
+title: Pvot Developer
+description: >-
+  Build for Pvot: put your app in reach of Veya, the on-device assistant, with no server and no
+  account.
+url: "https://pvot-oss.github.io"
+baseurl: "/developer"
+lang: en
+main_site: "https://pvot-oss.github.io"
+github: "https://github.com/PVOT-OSS"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "documentation" }
+    values: { layout: doc }
+  - scope: { path: "design" }
+    values: { layout: doc }
+
+nav:
+  - { label: "Veya", href: "/veya/" }
+  - { label: "Documentation", href: "/documentation/veya/" }
+  - { label: "Design", href: "/design/veya/" }
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - CONTRIBUTING.md
+  - CODE_OF_CONDUCT.md
+  - LICENSES
+  - REUSE.toml
+  - scripts
+  - vendor
