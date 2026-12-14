@@ -1,0 +1,13 @@
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="{{ '/' | relative_url }}">Pvot <span>Developer</span></a>
+    <nav class="top-nav" aria-label="Sections">
+      {%- assign section = page.url | split: '/' | slice: 1 | first %}
+      {%- for item in site.nav %}
+      {%- assign target = item.href | split: '/' | slice: 1 | first %}
+      <a href="{{ item.href | relative_url }}"{% if section == target %} aria-current="page"{% endif %}>{{ item.label }}</a>
+      {%- endfor %}
+    </nav>
+    <a class="top-gh" href="{{ site.github }}" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</header>
