@@ -1,0 +1,53 @@
+---
+layout: base
+title: Pvot Cloud
+description: "Pvot Cloud backs up a phone to storage the user picks, encrypted with a phrase only they hold. Add the Pvot Cloud SDK and your app's data and sign-ins come along."
+---
+<section class="hero">
+  <p class="eyebrow">Pvot Cloud</p>
+  <h1 class="display">Your app's data,<br>back on any phone.</h1>
+  <p class="lede">Pvot Cloud makes encrypted backups of a phone to a folder, SD card or USB drive the user
+    picks. Add the SDK and your app's data, sign-ins included, goes into those backups and comes back after
+    a restore. No account, no server, no network permission.</p>
+  <div class="btns">
+    <a class="btn btn-solid" href="{{ '/documentation/pvot-cloud/' | relative_url }}">Read the docs</a>
+    <a class="btn btn-line" href="{{ '/documentation/pvot-cloud/quickstart/' | relative_url }}">Add backups in five minutes</a>
+  </div>
+</section>
+
+<section class="section">
+  <h2>As much as you need.</h2>
+  <p>Start with nothing. Say more when your app has more to keep.</p>
+  <div class="cards steps">
+    <a class="card" href="{{ '/documentation/pvot-cloud/quickstart/' | relative_url }}">
+      <h3>Nothing to write</h3>
+      <p>Add the library. Files, databases and preferences are backed up the way Android's Auto Backup
+        would, and come back after a restore.</p>
+      <span class="more">Quick start →</span>
+    </a>
+    <a class="card" href="{{ '/documentation/pvot-cloud/choosing-data/' | relative_url }}">
+      <h3>Choose what matters</h3>
+      <p>Name the databases, preferences and files to keep, and add your own types with a schema version
+        that older backups still import.</p>
+      <span class="more">Choose what to back up →</span>
+    </a>
+    <a class="card" href="{{ '/documentation/pvot-cloud/sign-ins/' | relative_url }}">
+      <h3>Sign-ins too</h3>
+      <p>Export saved accounts in readable form and encrypt them again on import, so they survive a new
+        phone even when your keys can't.</p>
+      <span class="more">Back up sign-ins →</span>
+    </a>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Built to be trusted.</h2>
+  <div class="cards">
+    <div class="card"><h3>Your app decides</h3><p>Nothing leaves your app until the user allows Pvot Cloud
+      in a dialog your app shows, checked against its signing certificate on every call.</p></div>
+    <div class="card"><h3>Encrypted end to end</h3><p>Backups are encrypted with a recovery phrase only the
+      user holds, on storage they chose.</p></div>
+    <div class="card"><h3>Open format</h3><p>A restic repository, a tar archive per app and plain JSON.
+      Users can open a backup on a computer without Pvot Cloud.</p></div>
+  </div>
+</section>
