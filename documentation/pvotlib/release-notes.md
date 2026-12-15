@@ -10,7 +10,7 @@ PvotLib follows [semantic versioning](https://semver.org): a major version may b
 versions add to it, and patch versions only fix things. `design-system`, `core-ui` and
 `design-system-views` are released together under one version.
 
-## Unreleased
+## 1.2.0 (2026-12-15)
 
 ### Added
 - `design-system`: `PvotOnboardingSheet`, a full-height sheet for one step of a setup flow (icon,

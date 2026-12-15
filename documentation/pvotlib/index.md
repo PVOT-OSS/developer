@@ -36,7 +36,7 @@ Then the libraries, for example through the version catalog:
 
 ```toml
 [versions]
-pvot = "1.0.0"
+pvot = "1.2.0"
 
 [libraries]
 pvot-design-system = { group = "com.prauga.pvot", name = "design-system", version.ref = "pvot" }
