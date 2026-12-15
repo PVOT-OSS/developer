@@ -40,3 +40,23 @@ pvotlib:
       links:
         - { title: "Guide", href: "/documentation/pvotlib/guide/" }
         - { title: "Release notes", href: "/documentation/pvotlib/release-notes/" }
+
+cloud:
+  title: Pvot Cloud
+  groups:
+    - title: Start
+      links:
+        - { title: "How Pvot Cloud backs up your app", href: "/documentation/pvot-cloud/" }
+        - { title: "Add backups in five minutes", href: "/documentation/pvot-cloud/quickstart/" }
+    - title: Pvot Cloud SDK
+      links:
+        - { title: "Choose what to back up", href: "/documentation/pvot-cloud/choosing-data/" }
+        - { title: "Back up sign-ins", href: "/documentation/pvot-cloud/sign-ins/" }
+        - { title: "Who can read your data", href: "/documentation/pvot-cloud/approval/" }
+        - { title: "How restores work", href: "/documentation/pvot-cloud/restore/" }
+        - { title: "Test on a device", href: "/documentation/pvot-cloud/testing/" }
+    - title: Reference
+      links:
+        - { title: "Binder protocol", href: "/documentation/pvot-cloud/protocol/" }
+        - { title: "Backup formats", href: "/documentation/pvot-cloud/formats/" }
+
