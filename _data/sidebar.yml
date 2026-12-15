@@ -28,3 +28,15 @@ veya:
     - title: Design
       links:
         - { title: "Designing for Veya", href: "/design/veya/" }
+
+pvotlib:
+  title: PvotLib
+  groups:
+    - title: Start
+      links:
+        - { title: "Get started", href: "/documentation/pvotlib/" }
+        - { title: "Design and component rules", href: "/documentation/pvotlib/rules/" }
+    - title: Reference
+      links:
+        - { title: "Guide", href: "/documentation/pvotlib/guide/" }
+        - { title: "Release notes", href: "/documentation/pvotlib/release-notes/" }
