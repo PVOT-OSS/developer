@@ -3,7 +3,7 @@ title: "Release notes"
 eyebrow: PvotLib
 sidebar: pvotlib
 permalink: /documentation/pvotlib/release-notes/
-summary: What changed in each version of design-system, core-ui and design-system-views.
+summary: What changed in each version of design-system, core-ui and design-system-views. Each GitHub release also lists its commits.
 ---
 
 PvotLib follows [semantic versioning](https://semver.org): a major version may break the API, minor

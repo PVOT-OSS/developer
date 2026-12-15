@@ -444,7 +444,7 @@ matching on the message.
   `./gradlew build` and CI fail when it changes without `./gradlew apiDump`; commit the `.api`
   diff with the change.
 - Semantic versioning. Before 1.0.0, a minor version may break the API; list every break in the
-  changelog.
+  [release notes](../release-notes/).
 - Library resources start with `pvot_` (lint enforces it).
 
 **Design**
@@ -465,7 +465,7 @@ matching on the message.
 1. The composable, in the package of its layer, with KDoc and a `*Defaults` object for its values.
 2. A catalog page: add a page composable under `catalog/.../hub/` and list it in `CatalogEntries.kt`.
 3. A row in the components table of this guide, in the [developer site](https://github.com/PVOT-OSS/developer) repository.
-4. An entry in `CHANGELOG.md` under the unreleased version.
+4. An entry under Unreleased in the [release notes](../release-notes/) on this site.
 5. `./gradlew apiDump`, then `./gradlew build`.
 6. Look at it on a phone: `./gradlew :catalog:installDebug`.
 
